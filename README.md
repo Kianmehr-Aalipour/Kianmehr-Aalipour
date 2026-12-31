@@ -1,13 +1,13 @@
-# Kianmehr (Kian) Aalipour, MPH
+# Kianmehr Aalipour
 
-I'm a PhD student in Epidemiology at the Indiana University School of Public Health in Bloomington, minoring in Machine Learning and Bioinformatics. I use causal inference, machine learning and transcriptomics to study chronic and respiratory diseases.
+I am a PhD student in Epidemiology at the Indiana University School of Public Health in Bloomington, with minors in Machine Learning and Bioinformatics. I apply epidemiologic methods, including causal inference, machine learning, and transcriptomics, to study chronic and respiratory diseases.
 
 **[Google Scholar](https://scholar.google.com/citations?user=-SzwEkQAAAAJ)** · **[LinkedIn](https://www.linkedin.com/in/kianmehr-aalipour-22a372355)**
 
 ### What I work on
 
 - **Prediction:** machine learning and deep learning models for asthma exacerbations
-- **Pharmacoepidemiology:** GLP-1 receptor agonists and asthma exacerbations in adults with type 2 diabetes
+- **Pharmacoepidemiology:** GLP-1 receptor agonists and asthma exacerbations in adults
 - **Respiratory health:** outcomes and health care use among U.S. children with RSV
 - **Transcriptomics:** prognostic gene signatures in lung adenocarcinoma
 
