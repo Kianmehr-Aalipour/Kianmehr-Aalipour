@@ -1,4 +1,4 @@
-# Kianmehr Aalipour, MPH
+# Kianmehr Aalipour
 
 I am a PhD student in Epidemiology at the Indiana University School of Public Health in Bloomington, with minors in Machine Learning and Bioinformatics. I combine epidemiologic methods, such as causal inference, with machine learning and transcriptomics to study chronic and respiratory diseases.
 
