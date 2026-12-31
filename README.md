@@ -17,9 +17,9 @@ These projects are ongoing. I'll share methods and results as each one is publis
 
 | Area | What I use |
 |---|---|
-| Causal inference | Target trial emulation, new-user active-comparator designs, propensity scores |
-| Machine learning | Gradient boosting, LSTM networks, calibration and validation |
-| Omics | Single-cell and bulk RNA-seq, enrichment analysis |
+| Causal Inference | Target trial emulation, new-user active-comparator designs, propensity scores |
+| Machine Learning and Deep Learning | Gradient boosting, LSTM networks, calibration and validation |
+| Transcriptomics | Single-cell and bulk RNA-seq, enrichment analysis |
 | Evidence synthesis | Systematic review, meta-analysis, risk-of-bias assessment |
 | Data and code | Electronic health records, OMOP CDM, R, Python, SAS (currently learning) |
 
